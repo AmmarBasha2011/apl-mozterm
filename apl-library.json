@@ -1,0 +1,20 @@
+{
+  "name": "mozterm",
+  "package": "mozterm",
+  "version": "1.0.0",
+  "title": "مكتبة mozterm — مكتبة mozterm للغة APL للغة APL",
+  "description": "مكتبة mozterm للغة APL. كلمات عربية للغة APL تلف حزمة mozterm.",
+  "entry": "mozterm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mozterm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mozterm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mozterm"
+}
